@@ -56,6 +56,13 @@
     "note": "Example: 食べへん = 食べない。 (Set 3)"
   },
   {
+    "dialect": "〜やねん",
+    "standardJapanese": "〜なんだ",
+    "english": "it is that...",
+    "region": "Kansai",
+    "note": "Explanatory ending in conversation. (Set 6)"
+  },
+  {
     "dialect": "なまら",
     "standardJapanese": "とても",
     "english": "very",
@@ -243,6 +250,13 @@
     "english": "negative form",
     "region": "Kansai",
     "note": "Example: 食べへん = 食べない。 (Set 3)"
+  },
+  {
+    "dialect": "〜やねん",
+    "standardJapanese": "〜なんだ",
+    "english": "it is that...",
+    "region": "Kansai",
+    "note": "Explanatory ending in conversation. (Set 6)"
   },
   {
     "dialect": "〜ばい",
@@ -446,5 +460,12 @@
   "english": "negative form",
   "region": "Kansai",
   "note": "Example: 食べへん = 食べない。 (Set 3)"
+  },
+  {
+    "dialect": "〜やねん",
+    "standardJapanese": "〜なんだ",
+    "english": "it is that...",
+    "region": "Kansai",
+    "note": "Explanatory ending in conversation. (Set 6)"
   }
 ]
